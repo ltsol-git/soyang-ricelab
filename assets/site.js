@@ -12,6 +12,17 @@
     });
   }
 
+  // COMPANY 버튼 → 사업자 정보 패널
+  var coBtn = document.getElementById('co-btn');
+  var co = document.getElementById('co');
+  if (coBtn && co) {
+    coBtn.addEventListener('click', function () {
+      co.hidden = !co.hidden;
+      coBtn.setAttribute('aria-expanded', co.hidden ? 'false' : 'true');
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !co.hidden) { co.hidden = true; coBtn.setAttribute('aria-expanded', 'false'); coBtn.focus(); } });
+  }
+
   // 스크롤 페이드인 (절제된 효과)
   var fades = document.querySelectorAll('.fade');
   if ('IntersectionObserver' in window) {
