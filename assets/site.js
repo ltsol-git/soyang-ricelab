@@ -23,6 +23,41 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !co.hidden) { co.hidden = true; coBtn.setAttribute('aria-expanded', 'false'); coBtn.focus(); } });
   }
 
+  // HOME 캐러셀: 자동 전환 + 장수 표시
+  document.querySelectorAll('.carousel').forEach(function (c) {
+    var imgs = c.querySelectorAll('.slides img'), dots = c.querySelectorAll('.dot'), cnt = c.querySelector('.count b');
+    var i = 0, n = imgs.length, timer = null;
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function go(k) {
+      i = (k + n) % n;
+      imgs.forEach(function (im, j) { im.classList.toggle('on', j === i); });
+      dots.forEach(function (d, j) { d.classList.toggle('on', j === i); if (j === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
+      if (cnt) cnt.textContent = (i + 1 < 10 ? '0' : '') + (i + 1);
+    }
+    function play() { if (!still) { stop(); timer = setInterval(function () { go(i + 1); }, 4000); } }
+    function stop() { if (timer) clearInterval(timer); timer = null; }
+    dots.forEach(function (d, j) { d.addEventListener('click', function () { go(j); play(); }); });
+    var pv = c.querySelector('.prev'), nx = c.querySelector('.next');
+    if (pv) pv.addEventListener('click', function () { go(i - 1); play(); });
+    if (nx) nx.addEventListener('click', function () { go(i + 1); play(); });
+    c.addEventListener('mouseenter', stop); c.addEventListener('mouseleave', play);
+    c.addEventListener('focusin', stop); c.addEventListener('focusout', play);
+    play();
+  });
+
+  // ABOUT: 스크롤 위치에 따라 왼쪽 사진 교체
+  var pics = document.querySelectorAll('.sc-pics img');
+  if (pics.length && 'IntersectionObserver' in window) {
+    var po = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        var id = e.target.id;
+        pics.forEach(function (im) { im.classList.toggle('on', im.getAttribute('data-for') === id); });
+      });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    document.querySelectorAll('.panel').forEach(function (p) { po.observe(p); });
+  }
+
   // 스크롤 페이드인 (절제된 효과)
   var fades = document.querySelectorAll('.fade');
   if ('IntersectionObserver' in window) {
