@@ -238,10 +238,20 @@ ul,ol{list-style:none;padding:0}
 /* 약도: 잘림 없이 전체 + 소양주조 가게 롤오버 확대 */
 .map{position:relative;display:block;align-self:start}
 .map>img:first-child{width:100%;height:auto;display:block}
-.map .shop{position:absolute;left:40.847%;top:18.867%;width:23.127%;height:auto;aspect-ratio:355/283;max-width:none;transform-origin:50% 92%;transition:transform .4s cubic-bezier(.2,.7,.3,1),filter .4s ease;pointer-events:none}
-.map:hover .shop,.map:focus-visible .shop{transform:scale(1.1);filter:drop-shadow(0 4px 8px rgba(0,0,0,.15))}
-.map-cta{position:absolute;right:12px;top:12px;background:var(--ink);color:var(--white);font-size:11px;font-weight:700;letter-spacing:.06em;padding:8px 12px;opacity:0;transition:opacity .25s}
-.map:hover .map-cta,.map:focus-visible .map-cta{opacity:1}
-.map:hover{color:inherit}
-@media (hover:none){.map-cta{opacity:1}}
-@media (prefers-reduced-motion:reduce){.map .shop{transition:none}}
+
+
+/* ---------- 12/3 수정 (2) ---------- */
+/* 캐러셀: 점 표시를 사진 안 하단에 겹치기 */
+.slides .dots{position:absolute;left:0;right:0;bottom:20px;z-index:2;justify-content:center}
+.slides .dot{background:rgba(255,255,255,.55)}
+.slides .dot.on{background:var(--white)}
+.slides .dot:hover{background:var(--green)}
+/* 회전 로고: 마우스를 올리면 초록 원 배경 */
+.logo{position:relative}
+.logo::before{content:"";position:absolute;inset:-17%;border-radius:50%;background:var(--green);opacity:0;transform:scale(.7);transition:opacity .3s ease,transform .3s ease}
+.logo img{position:relative}
+.logo:hover::before,.logo:focus-visible::before{opacity:1;transform:none}
+.logo:hover,.logo:focus-visible{color:inherit}
+/* 푸터: 본문과 같은 왼쪽 여백 */
+@media (min-width:821px){.ft{margin-left:196px}}
+.slides .dots{filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
