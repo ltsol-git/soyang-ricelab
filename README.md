@@ -16,8 +16,9 @@
 
 ## 오픈 전에 채워야 할 것
 
-- [ ] 막걸리 스토어 주소: 모든 페이지의 `href="#store"` (외부 링크는 새 탭으로 열림)
-- [ ] 인스타그램 주소: `href="#instagram"`
+- [x] 막걸리 스토어: https://smartstore.naver.com/soyangbrewery (새 탭)
+- [ ] 제품별 스마트스토어 상품 주소 (공지천 6°, 감자生막걸리, 현재 10도, 3종 세트, 선물세트) — 지금은 스토어 첫 화면으로 연결
+- [x] 인스타그램: https://www.instagram.com/s.rice_lab/
 - [ ] 문의 폼 받는 곳: `contact.html`의 `<form action="#">`를 Formspree 등 주소로 바꾸기 (지금은 '준비 중' 안내만 표시)
 - [ ] 네이버 지도 · 카카오맵 링크 (`#naver-map`, `#kakao-map`, ABOUT 페이지)
 - [ ] COMPANY 패널 사업자 정보 (모든 페이지 하단 COMPANY 버튼)
