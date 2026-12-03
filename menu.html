@@ -3,50 +3,122 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>메뉴 | 소양라이스랩</title>
-<meta name="description" content="춘천 쌀로 빚은 생막걸리와 그 막걸리로 3일 발효한 대왕술빵. 소양라이스랩 소양댐점.">
-<link rel="icon" href="images/seal.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Anton&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-body{margin:0;background:#FFFFFF}
-a{color:#1B1818;text-decoration:none}a:hover{opacity:.6}
-.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:999px;background:#1B1818;color:#FFFFFF;font-size:12px;font-weight:700;letter-spacing:.03em;box-sizing:border-box;white-space:nowrap}
-.pill:hover{opacity:.8;color:#FFFFFF}
-.pill.g{background:#45BC56;color:#1B1818}.pill.g:hover{color:#1B1818}
-.pill.o{background:#FFFFFF;color:#1B1818;border:1px solid #1B1818}.pill.o:hover{color:#1B1818}
-.ph{background:#F4F4F1;color:#6A6666;display:flex;align-items:center;justify-content:center;text-align:center;font-size:12px;padding:12px;box-sizing:border-box}
-.cur{text-decoration:underline;text-decoration-color:#45BC56;text-decoration-thickness:3px;text-underline-offset:6px}
-@media (max-width:720px){.hide-sm{display:none !important}}
-</style>
+<title>MENU | 소양라이스랩</title>
+<meta name="description" content="대왕술빵, 소양주조 막걸리, 매장 음료 메뉴와 가격.">
+<meta property="og:title" content="MENU | 소양라이스랩">
+<meta property="og:description" content="대왕술빵, 소양주조 막걸리, 매장 음료 메뉴와 가격.">
+<meta property="og:image" content="images/photo/sign-wall.jpg">
+<link rel="icon" href="images/seal-black.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<div style="font-family: 'Noto Sans KR', sans-serif; color: #1B1818; background: #FFFFFF; min-width: 0; font-size: 13px; word-break: keep-all">
-<header style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 20px 48px; padding: 28px 32px">
-<a href="index.html" aria-label="소양라이스랩 홈" style="flex: 0 0 auto"><img src="images/logo.png" alt="SOYANG RICELAB" style="height: 28px; display: block"></a>
-<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 8px">
-<nav aria-label="보조 메뉴" style="display: flex; flex-wrap: wrap; gap: 18px; font-size: 12px; color: #5F5B5B"><a href="about.html#brewery" style="color: #5F5B5B">BREWERY</a><a href="index.html#visit" style="color: #5F5B5B">VISIT</a><a href="#instagram" style="color: #5F5B5B">INSTAGRAM</a></nav>
-<nav aria-label="주 메뉴" style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 13px; font-weight: 700; letter-spacing: .04em"><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="menu.html" class="cur">MENU</a><a href="contact.html">CONTACT</a></nav>
+<a class="sr" href="#main">본문 바로가기</a>
+<header class="hd">
+<div class="wrap hd-in">
+<nav class="gnb" aria-label="주 메뉴"><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="menu.html" aria-current="page">MENU</a><a href="location.html">LOCATION</a></nav>
+<a class="logo" href="index.html" aria-label="SOYANG RICE LAB 홈"><img src="images/seal-black.png" alt="SOYANG RICE LAB"></a>
+<nav class="gnb r" aria-label="보조 메뉴"><a href="contact.html">CONTACT</a><a href="#store">STORE ↗</a><a href="#instagram">INSTAGRAM ↗</a></nav>
+<button class="burger" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
 </div>
-<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 8px; font-size: 12px; font-weight: 500"><a href="#store">막걸리 STORE ↗</a><a href="contact.html">술빵 단체 주문</a></div>
-</header><section style="padding: 72px 32px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px">
-<h1 style="margin: 0; display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap"><span style="font-family: Anton, sans-serif; font-weight: 400; font-size: 48px; line-height: 1; letter-spacing: .01em">MENU<span style="color: #45BC56" aria-hidden="true">.</span></span><span style="font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: 20px">매장 메뉴</span></h1>
-<p style="margin: 0; font-size: 12px; line-height: 1.7; color: #4A4646; text-align: right">소양댐점 · 연중무휴 11:00–18:00<br>가격 단위: 원</p>
+<nav class="mnav" id="mnav" aria-label="모바일 메뉴"><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="menu.html" aria-current="page">MENU</a><a href="location.html">LOCATION</a><a href="contact.html">CONTACT</a><a href="#store">STORE ↗</a><a href="#instagram">INSTAGRAM ↗</a></nav>
+</header>
+<main id="main">
+
+<section class="sec tight" aria-labelledby="menu-t" style="padding-bottom:40px">
+<div class="wrap" style="display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:14px"><p class="eyebrow">Menu</p><h1 class="h-xl en" id="menu-t">MENU</h1></div>
+<div class="tabs" data-filter-group="menu-list" role="group" aria-label="메뉴 분류"><button type="button" data-filter="all">ALL</button><button type="button" data-filter="sulppang">SULPPANG</button><button type="button" data-filter="makgeolli">MAKGEOLLI</button><button type="button" data-filter="beverage">BEVERAGE</button></div>
+</div>
 </section>
-<section aria-label="메뉴 사진" style="padding: 0 32px 24px"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px"><img src="images/bread-plain.jpg" alt="대왕술빵 플레인" style="width: 100%; aspect-ratio: 1; object-fit: contain; display: block"><img src="images/bread-pumpkin.jpg" alt="대왕술빵 단호박" style="width: 100%; aspect-ratio: 1; object-fit: contain; display: block"><img src="images/bread-ssuk.jpg" alt="대왕술빵 쑥" style="width: 100%; aspect-ratio: 1; object-fit: contain; display: block"><img src="images/mak-gongjicheon.jpg" alt="공지천 6도" style="width: 100%; aspect-ratio: 1; object-fit: contain; display: block"><img src="images/mak-potato.jpg" alt="감자생막걸리 8도" style="width: 100%; aspect-ratio: 1; object-fit: contain; display: block"><img src="images/mak-hyunjae.jpg" alt="현재 10도" style="width: 100%; aspect-ratio: 1; object-fit: contain; display: block"></div></section>
-<section style="padding: 24px 32px 56px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 40px 48px"><div style="display: flex; flex-direction: column; gap: 36px"><div style="display: flex; flex-direction: column"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-bottom: 8px; border-bottom: 3px solid #45BC56"><h2 style="margin: 0; display: flex; gap: 8px; align-items: baseline"><span style="font-family: Anton, sans-serif; font-weight: 400; font-size: 20px">DESSERT</span><span style="font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: 15px">디저트</span></h2><span style="font-size: 11px; color: #5F5B5B">3일 발효 막걸리 술빵</span></div><ul style="list-style: none; margin: 0; padding: 0; font-size: 13px; line-height: 1.5"><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>대왕술빵 플레인</span><span style="font-weight: 700; white-space: nowrap">6,000</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>대왕술빵 단호박</span><span style="font-weight: 700; white-space: nowrap">6,000</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>대왕술빵 쑥</span><span style="font-weight: 700; white-space: nowrap">6,000</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>대왕술빵 러스크</span><span style="font-weight: 700; white-space: nowrap">4,500</span></li></ul><p style="margin: 8px 0 0; font-size: 11px; color: #5F5B5B">술빵 온라인 판매는 준비 중입니다. 단체·기관 주문은 문의로 받습니다.</p><div style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px"><a class="pill o" href="contact.html">술빵 주문 문의</a></div></div></div><div style="display: flex; flex-direction: column; gap: 36px"><div style="display: flex; flex-direction: column"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-bottom: 8px; border-bottom: 3px solid #45BC56"><h2 style="margin: 0; display: flex; gap: 8px; align-items: baseline"><span style="font-family: Anton, sans-serif; font-weight: 400; font-size: 20px">MAKGEOLLI</span><span style="font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: 15px">막걸리</span></h2><span style="font-size: 11px; color: #5F5B5B">병</span></div><ul style="list-style: none; margin: 0; padding: 0; font-size: 13px; line-height: 1.5"><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>공지천 6도<br><span style="font-size: 11px; color: #5F5B5B">750ml</span></span><span style="font-weight: 700; white-space: nowrap">8,000</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>감자생막걸리 8도<br><span style="font-size: 11px; color: #5F5B5B">750ml</span></span><span style="font-weight: 700; white-space: nowrap">8,000</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>현재 10도<br><span style="font-size: 11px; color: #5F5B5B">500ml</span></span><span style="font-weight: 700; white-space: nowrap">16,000</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>3종 세트<br><span style="font-size: 11px; color: #5F5B5B">보냉백 무료 · 4,000원 할인</span></span><span style="font-weight: 700; white-space: nowrap">29,000</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>선물세트<br><span style="font-size: 11px; color: #5F5B5B">현재 10도 + 전용잔 + 선물상자</span></span><span style="font-weight: 700; white-space: nowrap">33,000</span></li></ul><p style="margin: 8px 0 0; font-size: 11px; color: #5F5B5B">병 제품은 온라인 스토어에서도 살 수 있어요.</p><div style="margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px"><a class="pill g" href="#store">막걸리 STORE ↗</a></div></div><div style="display: flex; flex-direction: column"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-bottom: 8px; border-bottom: 3px solid #45BC56"><h2 style="margin: 0; display: flex; gap: 8px; align-items: baseline"><span style="font-family: Anton, sans-serif; font-weight: 400; font-size: 20px">BY THE GLASS</span><span style="font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: 15px">막걸리 1잔</span></h2><span style="font-size: 11px; color: #5F5B5B">180ml</span></div><ul style="list-style: none; margin: 0; padding: 0; font-size: 13px; line-height: 1.5"><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>공지천 6도</span><span style="font-weight: 700; white-space: nowrap">2,800</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>감자생막걸리 8도</span><span style="font-weight: 700; white-space: nowrap">2,800</span></li></ul><p style="margin: 8px 0 0; font-size: 11px; color: #5F5B5B">테이크아웃 잔에 얼음과 함께 드려요.</p></div></div><div style="display: flex; flex-direction: column; gap: 36px"><div style="display: flex; flex-direction: column"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-bottom: 8px; border-bottom: 3px solid #45BC56"><h2 style="margin: 0; display: flex; gap: 8px; align-items: baseline"><span style="font-family: Anton, sans-serif; font-weight: 400; font-size: 20px">COFFEE</span><span style="font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: 15px">커피</span></h2><span style="font-size: 11px; color: #5F5B5B">뜨거운 / 차가운</span></div><ul style="list-style: none; margin: 0; padding: 0; font-size: 13px; line-height: 1.5"><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>아메리카노</span><span style="font-weight: 700; white-space: nowrap">4,000</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>카페라떼</span><span style="font-weight: 700; white-space: nowrap">5,000</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>바닐라라떼</span><span style="font-weight: 700; white-space: nowrap">5,500</span></li></ul></div><div style="display: flex; flex-direction: column"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-bottom: 8px; border-bottom: 3px solid #45BC56"><h2 style="margin: 0; display: flex; gap: 8px; align-items: baseline"><span style="font-family: Anton, sans-serif; font-weight: 400; font-size: 20px">DRINK</span><span style="font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: 15px">음료</span></h2><span style="font-size: 11px; color: #5F5B5B">차가운</span></div><ul style="list-style: none; margin: 0; padding: 0; font-size: 13px; line-height: 1.5"><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>골드메달 애플쥬스</span><span style="font-weight: 700; white-space: nowrap">4,000</span></li><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>분다버그 핑크자몽</span><span style="font-weight: 700; white-space: nowrap">4,000</span></li></ul></div><div style="display: flex; flex-direction: column"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 8px; padding-bottom: 8px; border-bottom: 3px solid #45BC56"><h2 style="margin: 0; display: flex; gap: 8px; align-items: baseline"><span style="font-family: Anton, sans-serif; font-weight: 400; font-size: 20px">ETC</span><span style="font-family: 'Black Han Sans', sans-serif; font-weight: 400; font-size: 15px">기타</span></h2><span style="font-size: 11px; color: #5F5B5B"></span></div><ul style="list-style: none; margin: 0; padding: 0; font-size: 13px; line-height: 1.5"><li style="display: flex; justify-content: space-between; gap: 16px; padding: 9px 0; border-bottom: 1px solid #EDEDEA"><span>보냉백</span><span style="font-weight: 700; white-space: nowrap">1,000</span></li></ul></div></div></section>
-<section style="background: #F1F9F2; padding: 18px 32px; font-size: 12px; line-height: 1.8">알러지가 있는 분은 직원에게 문의해 주세요. · 주류는 만 19세 이상만 주문할 수 있습니다. · 막걸리 병 제품은 <a href="#store" style="font-weight: 700; text-decoration: underline">온라인 스토어</a>에서도 살 수 있습니다.</section>
-<footer style="border-top: 1px solid #E6E6E3; padding: 40px 32px 96px; display: flex; flex-wrap: wrap; gap: 24px 48px; align-items: flex-start; font-size: 12px; line-height: 1.9; color: #5F5B5B">
-<img src="images/seal.png" alt="SOYANG RICELAB 원형 로고" style="width: 64px; height: auto; display: block">
-<div style="flex: 1 1 360px">
-<p style="margin: 0; color: #1B1818; font-weight: 700">주식회사 소양라이스랩</p>
-<p style="margin: 0">대표 이명규 · 사업자등록번호 [ ] · 통신판매업신고 [ ]</p>
-<p style="margin: 0">강원 춘천시 신북읍 상천3길 4 · T [ ] · E [ ]</p>
-<p style="margin: 0">주류는 만 19세 미만에게 판매하지 않습니다.</p>
+<div id="menu-list">
+<section class="sec tight line-top" id="sulppang" data-cat="sulppang" aria-labelledby="s-t">
+<div class="wrap">
+<div class="sec-hd"><div style="display:flex;flex-direction:column;gap:10px"><h2 class="h-l en" id="s-t">SULPPANG</h2><p class="body">직접 빚은 막걸리로 만든 소양의 대왕술빵.</p></div><p class="small" style="max-width:360px;text-align:right">술빵은 매장에서 판매합니다. 온라인 판매는 준비 중이며,<br>단체·대량 주문은 구매문의로 받습니다.</p></div>
+<div class="plist"><article class="item fade" data-cat="sulppang">
+<div class="swap contain"><img src="images/bread-plain.jpg" alt="대왕 플레인술빵" loading="lazy"></div>
+<h3 class="nm">대왕 플레인술빵</h3>
+<p class="nm-en">Plain Makgeolli Bread</p>
+<p class="desc">직접 빚은 생막걸리로 3일 발효한 기본 술빵. 담백하고 폭신합니다.</p>
+<div class="meta"><span class="price">6,000원</span><a class="btn" href="contact.html?product=대왕 플레인술빵">구매문의</a></div>
+</article><article class="item fade" data-cat="sulppang">
+<div class="swap contain"><img src="images/bread-pumpkin.jpg" alt="대왕 단호박술빵" loading="lazy"></div>
+<h3 class="nm">대왕 단호박술빵</h3>
+<p class="nm-en">Sweet Pumpkin Makgeolli Bread</p>
+<p class="desc">단호박을 올려 함께 찐 술빵.</p>
+<div class="meta"><span class="price">6,000원</span><a class="btn" href="contact.html?product=대왕 단호박술빵">구매문의</a></div>
+</article><article class="item fade" data-cat="sulppang">
+<div class="swap contain"><img src="images/bread-ssuk.jpg" alt="대왕 쑥술빵" loading="lazy"></div>
+<h3 class="nm">대왕 쑥술빵</h3>
+<p class="nm-en">Mugwort Makgeolli Bread</p>
+<p class="desc">쑥 반죽에 고소한 콩고물을 더한 술빵.</p>
+<div class="meta"><span class="price">6,000원</span><a class="btn" href="contact.html?product=대왕 쑥술빵">구매문의</a></div>
+</article><article class="item fade" data-cat="sulppang">
+<div class="swap contain"><div class="ph cover" style="height:100%">[사진 준비중] 대왕 술빵러스크</div></div>
+<h3 class="nm">대왕 술빵러스크</h3>
+<p class="nm-en">Makgeolli Bread Rusk</p>
+<p class="desc">술빵을 구워 만든 러스크.</p>
+<div class="meta"><span class="price">4,500원</span><a class="btn" href="contact.html?product=대왕 술빵러스크">구매문의</a></div>
+</article></div>
 </div>
-<p style="margin: 0">© SOYANG RICELAB</p>
-</footer><nav class="hide-sm" aria-label="바로가기" style="position: fixed; left: 32px; bottom: 20px; display: flex; gap: 8px; z-index: 10"><a class="pill" href="about.html">ABOUT</a><a class="pill" href="menu.html">MENU</a><a class="pill" href="contact.html">CONTACT</a></nav>
-<a class="pill g" href="#store" style="position: fixed; right: 32px; bottom: 20px; z-index: 10">막걸리 STORE</a>
+</section>
+<section class="sec tight ivory" id="makgeolli" data-cat="makgeolli" aria-labelledby="m-t">
+<div class="wrap">
+<div class="sec-hd"><div style="display:flex;flex-direction:column;gap:10px"><h2 class="h-l en" id="m-t">MAKGEOLLI</h2><p class="body">춘천의 쌀을 빚어 만든 소양주조의 우리 술.</p></div><p class="small" style="max-width:360px;text-align:right">병 제품은 공식 온라인 스토어에서 구매할 수 있습니다.<br>주류는 만 19세 이상만 구매할 수 있습니다.</p></div>
+<div class="plist"><article class="item fade" data-cat="makgeolli">
+<div class="swap contain"><img src="images/mak-gongjicheon.jpg" alt="공지천 6°" loading="lazy"><img class="alt" src="images/photo/gongjicheon-paddy.jpg" alt="" loading="lazy"></div>
+<h3 class="nm">공지천 6°</h3>
+<p class="nm-en">Gong Ji Cheon · 750ml · 6%</p>
+<p class="desc">춘천 특등급 쌀로 빚은 생막걸리. [맛 특징 한 줄]</p>
+<div class="meta"><span class="price">8,000원</span><a class="btn" href="#store">ONLINE STORE ↗</a></div>
+</article><article class="item fade" data-cat="makgeolli">
+<div class="swap contain"><img src="images/mak-potato.jpg" alt="감자生막걸리" loading="lazy"></div>
+<h3 class="nm">감자生막걸리</h3>
+<p class="nm-en">Potato Fresh Makgeolli · 750ml · 8%</p>
+<p class="desc">춘천 특등급 쌀로 빚은 생막걸리. [맛 특징 한 줄]</p>
+<div class="meta"><span class="price">8,000원</span><a class="btn" href="#store">ONLINE STORE ↗</a></div>
+</article><article class="item fade" data-cat="makgeolli">
+<div class="swap contain"><img src="images/mak-hyunjae.jpg" alt="현재 10도" loading="lazy"></div>
+<h3 class="nm">현재 10도</h3>
+<p class="nm-en">Hyun Jae · 500ml · 10%</p>
+<p class="desc">The present becomes the past. [맛 특징 한 줄]</p>
+<div class="meta"><span class="price">16,000원</span><a class="btn" href="#store">ONLINE STORE ↗</a></div>
+</article><article class="item fade" data-cat="makgeolli">
+<div class="swap contain"><img src="images/mak-set.jpg" alt="막걸리 3종 세트" loading="lazy"></div>
+<h3 class="nm">막걸리 3종 세트</h3>
+<p class="nm-en">Makgeolli Set of 3</p>
+<p class="desc">공지천 6° · 감자生막걸리 · 현재 10도. 보냉백 무료 (4,000원 할인)</p>
+<div class="meta"><span class="price">29,000원</span><a class="btn" href="#store">ONLINE STORE ↗</a></div>
+</article><article class="item fade" data-cat="makgeolli">
+<div class="swap contain"><div class="ph cover" style="height:100%">[사진 준비중] 현재 선물세트</div></div>
+<h3 class="nm">현재 선물세트</h3>
+<p class="nm-en">Hyun Jae Gift Set</p>
+<p class="desc">현재 10도 + 전용잔 + 선물상자</p>
+<div class="meta"><span class="price">33,000원</span><a class="btn" href="#store">ONLINE STORE ↗</a></div>
+</article></div>
 </div>
+</section>
+<section class="sec tight" id="beverage" data-cat="beverage" aria-labelledby="b-t">
+<div class="wrap">
+<div class="sec-hd"><div style="display:flex;flex-direction:column;gap:10px"><h2 class="h-l en" id="b-t">BEVERAGE</h2><p class="body">소양라이스랩 매장에서 즐길 수 있는 음료와 기타 메뉴.</p></div></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:40px 48px"><div class="fade"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--ink)"><h3 class="h-m" style="font-size:18px"><span class="en">BY THE GLASS</span> <span style="font-weight:600;font-size:14px">막걸리 1잔</span></h3><span class="small">180ml</span></div><ul style="font-size:14px"><li style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)"><span>공지천 6°</span><span style="font-weight:700;white-space:nowrap">2,800원</span></li><li style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)"><span>감자生막걸리 8°</span><span style="font-weight:700;white-space:nowrap">2,800원</span></li></ul><p class="small" style="margin-top:10px">테이크아웃 잔에 얼음과 함께 드려요.</p></div><div class="fade"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--ink)"><h3 class="h-m" style="font-size:18px"><span class="en">COFFEE</span> <span style="font-weight:600;font-size:14px">커피</span></h3><span class="small">HOT / ICED</span></div><ul style="font-size:14px"><li style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)"><span>아메리카노</span><span style="font-weight:700;white-space:nowrap">4,000원</span></li><li style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)"><span>카페라떼</span><span style="font-weight:700;white-space:nowrap">5,000원</span></li><li style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)"><span>바닐라라떼</span><span style="font-weight:700;white-space:nowrap">5,500원</span></li></ul></div><div class="fade"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--ink)"><h3 class="h-m" style="font-size:18px"><span class="en">DRINK</span> <span style="font-weight:600;font-size:14px">음료</span></h3><span class="small">ICED</span></div><ul style="font-size:14px"><li style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)"><span>골드메달 애플쥬스</span><span style="font-weight:700;white-space:nowrap">4,000원</span></li><li style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)"><span>분다버그 핑크자몽</span><span style="font-weight:700;white-space:nowrap">4,000원</span></li><li style="display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)"><span>보냉백</span><span style="font-weight:700;white-space:nowrap">1,000원</span></li></ul></div></div>
+<p class="small" style="margin-top:32px">알러지가 있는 분은 직원에게 문의해 주세요.</p>
+</div>
+</section>
+</div>
+
+</main>
+<footer class="ft">
+<div class="wrap ft-in">
+<div class="brand"><img src="images/logo.png" alt="SOYANG RICE LAB" style="height:22px;width:auto"><p style="margin-top:14px">쌀에서 시작된 소양의 이야기.<br>FROM RICE, FROM SOYANG.</p></div>
+<div class="corp">
+<div><b>주식회사 소양라이스랩</b><br>대표 [대표자명]<br>사업자등록번호 [ ]<br>통신판매업신고 [ ]<br>강원특별자치도 춘천시 신북읍 상천3길 4<br>T [전화번호] · E [이메일]</div>
+<div><b>농업회사법인 소양주조</b><br>대표 [대표자명]<br>사업자등록번호 [ ]<br>[사업장 주소]<br>T [전화번호] · E [이메일]</div>
+</div>
+<nav class="q" aria-label="바로가기"><a href="index.html">HOME</a><a href="about.html">ABOUT</a><a href="menu.html">MENU</a><a href="location.html">LOCATION</a><a href="contact.html">CONTACT</a><a href="#instagram">INSTAGRAM</a><a href="#store">ONLINE STORE</a></nav>
+<div class="bot"><span><a href="#privacy">개인정보처리방침</a> · <a href="#terms">이용약관</a> · 주류는 만 19세 미만에게 판매하지 않습니다.</span><span>© SOYANG RICE LAB. All rights reserved.</span></div>
+</div>
+</footer>
+<script src="assets/site.js"></script>
 </body>
 </html>
