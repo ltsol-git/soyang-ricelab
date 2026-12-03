@@ -230,3 +230,17 @@ ul,ol{list-style:none;padding:0}
   .panel{min-height:0;padding:40px 0}
   .panel .m{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
 }
+
+/* ---------- 12/3 수정 ---------- */
+.pic{display:block;width:100%;height:auto}
+.hero{align-items:start}
+.panel{justify-content:flex-start;padding-top:0}
+/* 약도: 잘림 없이 전체 + 소양주조 가게 롤오버 확대 */
+.map{position:relative;display:block;align-self:start}
+.map>img:first-child{width:100%;height:auto;display:block}
+.map .shop{position:absolute;left:39.87%;top:20.38%;width:24.92%;height:auto;aspect-ratio:375/295;max-width:none;transform-origin:50% 60%;transition:transform .35s ease,filter .35s ease;pointer-events:none}
+.map:hover .shop,.map:focus-visible .shop{transform:scale(1.25);filter:drop-shadow(0 6px 12px rgba(0,0,0,.18))}
+.map-cta{position:absolute;right:12px;bottom:12px;background:var(--ink);color:var(--white);font-size:11px;font-weight:700;letter-spacing:.06em;padding:8px 12px;opacity:0;transition:opacity .25s}
+.map:hover .map-cta,.map:focus-visible .map-cta{opacity:1}
+.map:hover{color:inherit}
+@media (hover:none){.map-cta{opacity:1}}
