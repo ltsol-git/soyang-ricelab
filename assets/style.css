@@ -261,3 +261,7 @@ ul,ol{list-style:none;padding:0}
 .grp p{font-size:12px;color:var(--sub)}
 /* 페이지 제목을 뺀 페이지의 첫 여백 */
 main>h1.sr+*{margin-top:48px}
+/* ---------- 12/4 사진 교체: 정사각형 통일 ---------- */
+.sc-pics{height:auto;max-height:none;aspect-ratio:1;align-self:start}
+.steps img{aspect-ratio:1}
+@media (max-width:820px){.panel .m{aspect-ratio:1}}
