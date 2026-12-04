@@ -281,3 +281,5 @@ main>h1.sr+*{margin-top:48px}
   .hero-txt.ov{left:calc(var(--pad) + 20px);right:calc(var(--pad) + 20px);bottom:56px}
   .hero-txt.ov .p br{display:none}
 }
+/* 이야기 단락 높이 상한: 화면이 아주 길어도(캔버스 등) 단락이 과하게 늘어나지 않게 */
+@media (min-width:821px){.panel{min-height:min(calc(100vh - 150px),720px)}}
