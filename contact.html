@@ -27,7 +27,8 @@
 
 <h1 class="sr">CONTACT</h1>
 <section class="split" aria-label="문의">
-<form id="inquiry" class="form a" action="#" method="POST" enctype="multipart/form-data" novalidate>
+<form id="inquiry" class="form a" action="#" method="POST" novalidate>
+
 <label class="fld full">문의 유형 *<select name="type" required><option value="">선택해 주세요</option><option>일반 구매문의</option><option>단체 및 대량주문</option><option>기업 및 기관 납품</option><option>브랜드 협업 및 제휴</option><option>기타 문의</option></select><span class="err" aria-live="polite"></span></label>
 <label class="fld">성함 / 담당자명 *<input name="name" type="text" autocomplete="name" required><span class="err" aria-live="polite"></span></label>
 <label class="fld">기업 및 기관명<input name="company" type="text" autocomplete="organization"></label>
@@ -37,7 +38,7 @@
 <label class="fld" data-bulk>희망 수량<input name="qty" type="text" placeholder="예) 100개"></label>
 <label class="fld" data-bulk>희망 납품일<input name="date" type="date"></label>
 <label class="fld full">문의 내용 *<textarea name="message" required></textarea><span class="err" aria-live="polite"></span></label>
-<label class="fld full">첨부파일<input name="attachment" type="file"></label>
+<p class="s full">사진이나 참고 자료는 접수 후 회신 메일로 보내주세요.</p>
 <div class="agree full"><input id="agree" name="agree" type="checkbox" required><div><label for="agree">개인정보 수집 및 이용에 동의합니다. (필수)</label><p class="s">수집 항목: 성함, 연락처, 이메일 · 목적: 문의 응대 · 보유 기간: [ ] — <a class="ul" href="#privacy">개인정보처리방침</a></p><span class="err" aria-live="polite"></span></div></div>
 <div class="full" style="display:flex;flex-direction:column;gap:14px"><button class="btn dark lg" type="submit" style="align-self:flex-start">문의 보내기</button><p id="form-result" class="notice" role="status" tabindex="-1" hidden></p></div>
 </form>

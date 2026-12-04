@@ -123,10 +123,13 @@
         return;
       }
       ev.preventDefault();
+      var btn = form.querySelector('button[type="submit"]');
+      btn.disabled = true; btn.textContent = '보내는 중…';
       fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-        .then(function (r) { if (!r.ok) throw new Error(); form.reset(); syncType(); return '문의가 접수되었습니다. 확인 후 연락드리겠습니다.'; })
+        .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || j.success === false) throw new Error(); }); })
+        .then(function () { form.reset(); syncType(); return '문의가 접수되었습니다. 확인 후 연락드리겠습니다.'; })
         .catch(function () { return '전송에 실패했습니다. 잠시 후 다시 시도하거나 전화로 연락해 주세요.'; })
-        .then(function (m) { var n = document.getElementById('form-result'); n.hidden = false; n.textContent = m; n.focus(); });
+        .then(function (m) { btn.disabled = false; btn.textContent = '문의 보내기'; var n = document.getElementById('form-result'); n.hidden = false; n.textContent = m; n.focus(); });
     });
   }
 })();
