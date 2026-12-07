@@ -335,3 +335,12 @@ main>h1.sr+*{margin-top:48px}
 .pp-b{padding:0 0 32px;font-size:13px;line-height:1.85;color:var(--sub)}
 .pp-b h3{font-size:14px;font-weight:700;color:var(--ink);margin:22px 0 6px}
 .pp-b ul{padding-left:18px;list-style:disc}
+/* 문의 양식 2열: 왼쪽 기본 정보, 오른쪽 문의 상세 */
+.split>.form.wide{grid-column:1/-1;max-width:1080px;gap:20px 40px}
+.form .col{display:flex;flex-direction:column;gap:18px;min-width:0}
+.form .pair{display:grid;grid-template-columns:1fr 1fr;gap:18px 16px}
+.form .pair:not(:has(.fld:not([hidden]))){display:none}
+.form .fld.grow{flex:1}
+.form .fld.grow textarea{flex:1;min-height:160px}
+@media (max-width:700px){.form .pair{grid-template-columns:1fr}}
+.form .fld input,.form .fld select{height:46px;min-height:46px}
