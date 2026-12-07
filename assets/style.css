@@ -322,3 +322,16 @@ main>h1.sr+*{margin-top:48px}
 /* 하단 고정 버튼(MENU·ABOUT·CONTACT·COMPANY): 검정 배경 + 초록 글자 */
 .chip{background:var(--ink);color:var(--green)}
 .chip:hover,.chip:focus-visible,.chip[aria-expanded="true"]{background:var(--green);color:var(--ink)}
+/* 문의 동의 안내 + 개인정보 처리방침 */
+.agree .cn{margin:6px 0 4px;padding-left:16px;list-style:disc;display:grid;gap:2px}
+.agree .cn b{color:var(--ink)}
+.pp{padding:0 var(--pad);margin-top:72px}
+.pp details{border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:860px}
+.pp summary{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:22px 0;cursor:pointer;list-style:none}
+.pp summary::-webkit-details-marker{display:none}
+.pp summary h2{font-size:18px;font-weight:800;margin:0}
+.pp summary .s::after{content:" +"}
+.pp details[open] summary .s{font-size:0}.pp details[open] summary .s::after{content:"접기 −";font-size:12px}
+.pp-b{padding:0 0 32px;font-size:13px;line-height:1.85;color:var(--sub)}
+.pp-b h3{font-size:14px;font-weight:700;color:var(--ink);margin:22px 0 6px}
+.pp-b ul{padding-left:18px;list-style:disc}

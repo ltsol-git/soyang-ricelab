@@ -133,3 +133,10 @@
     });
   }
 })();
+
+/* 개인정보 처리방침 링크: 펼치고 이동 */
+(function(){
+  function openPP(){var d=document.getElementById('privacy');if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});}}
+  document.querySelectorAll('[data-open="privacy"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openPP();});});
+  if(location.hash==='#privacy')openPP();
+})();

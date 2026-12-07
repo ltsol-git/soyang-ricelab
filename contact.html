@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@700;800&display=swap">
-<link rel="stylesheet" href="assets/style.css?v=202612071655">
+<link rel="stylesheet" href="assets/style.css?v=202612071705">
 </head>
 <body>
 <a class="sr" href="#main">본문 바로가기</a>
@@ -41,15 +41,55 @@
 <label class="fld" data-bulk>희망 납품일<input name="date" type="date"></label>
 <label class="fld full"><span>문의 내용 <span class="req" aria-hidden="true">*</span></span><textarea name="message" required></textarea><span class="err" aria-live="polite"></span></label>
 <p class="s full">사진이나 참고 자료는 접수 후 회신 메일로 보내주세요.</p>
-<div class="agree full"><input id="agree" name="agree" type="checkbox" required><div><label for="agree">개인정보 수집 및 이용에 동의합니다. (<span class="req">필수</span>)</label><p class="s">수집 항목: 성함, 연락처, 이메일 · 목적: 문의 응대 · 보유 기간: [ ] — <a class="ul" href="#privacy">개인정보처리방침</a></p><span class="err" aria-live="polite"></span></div></div>
+<div class="agree full"><input id="agree" name="agree" type="checkbox" required><div><label for="agree">개인정보 수집·이용에 동의합니다. (<span class="req">필수</span>)</label>
+<ul class="s cn">
+<li>수집 항목: (필수) 성함, 연락처, 문의 유형, 문의 내용 / (선택) 기업·기관명, 이메일, 문의 제품, 희망 수량, 희망 납품일</li>
+<li>이용 목적: 문의 확인과 답변, 견적·납품 안내</li>
+<li>보유 기간: <b>문의 처리 완료 후 1년</b>이 지나면 지체 없이 파기합니다. 단, 관계 법령에 따라 보존해야 하는 경우 그 기간 동안 보관합니다.</li>
+<li>입력하신 내용은 문의 전송 서비스(Web3Forms, 인도)를 거쳐 회사 이메일로 전달됩니다.</li>
+<li>동의를 거부할 수 있습니다. 거부하시면 이 양식으로는 문의를 접수할 수 없으며, 전화나 이메일로 문의하실 수 있습니다.</li>
+</ul>
+<p class="s">자세한 내용은 아래 <a class="ul" href="#privacy" data-open="privacy">개인정보 처리방침</a>을 확인해 주세요.</p><span class="err" aria-live="polite"></span></div></div>
 <div class="full" style="display:flex;flex-direction:column;gap:14px"><button class="btn dark lg" type="submit" style="align-self:flex-start">문의 보내기</button><p id="form-result" class="notice" role="status" tabindex="-1" hidden></p></div>
 </form>
+</section>
+<section class="pp" aria-labelledby="pp-t">
+<details id="privacy"><summary><h2 id="pp-t">개인정보 처리방침</h2><span class="s">펼쳐 보기</span></summary>
+<div class="pp-b">
+<p>주식회사 소양라이스랩(이하 ‘회사’)은 「개인정보 보호법」 제30조에 따라 정보주체의 개인정보를 보호하고 관련 고충을 원활하게 처리하기 위해 다음과 같이 개인정보 처리방침을 수립·공개합니다. 회사는 홈페이지의 문의 양식으로만 개인정보를 수집합니다.</p>
+<h3>1. 개인정보의 처리 목적</h3>
+<p>문의 접수와 사실 확인, 답변 및 견적·납품 안내, 처리 결과 회신을 위해 개인정보를 처리합니다. 이 목적 외의 용도로는 이용하지 않으며, 목적이 바뀌는 경우 미리 별도의 동의를 받겠습니다.</p>
+<h3>2. 처리하는 개인정보 항목</h3>
+<ul><li>필수: 성함(담당자명), 연락처, 문의 유형, 문의 내용</li><li>선택: 기업·기관명, 이메일, 문의 제품, 희망 수량, 희망 납품일</li></ul>
+<p>문의 내용에 주민등록번호, 계좌번호, 건강 정보 등 민감한 정보는 적지 말아 주세요.</p>
+<h3>3. 개인정보의 처리 및 보유 기간</h3>
+<p>문의 처리 완료 후 1년간 보유하고, 기간이 지나면 지체 없이 파기합니다. 다만 관계 법령에 따라 보존해야 하는 경우 해당 기간 동안 보관합니다. (예: 「전자상거래 등에서의 소비자보호에 관한 법률」에 따른 소비자의 불만 또는 분쟁 처리에 관한 기록 3년)</p>
+<h3>4. 개인정보의 제3자 제공</h3>
+<p>회사는 정보주체의 개인정보를 제3자에게 제공하지 않습니다. 다만 법령에 특별한 규정이 있는 경우는 예외로 합니다.</p>
+<h3>5. 개인정보 처리의 위탁 및 국외 이전</h3>
+<p>회사는 문의 내용을 회사 이메일로 전달하기 위해 다음과 같이 개인정보 처리를 위탁하며, 이 과정에서 개인정보가 국외로 이전됩니다.</p>
+<ul><li>이전받는 자: Web3Creative(Web3Forms 운영사)</li><li>이전되는 국가: 인도</li><li>이전 항목: 문의 양식에 입력한 항목 전체</li><li>이전 일시와 방법: ‘문의 보내기’를 누르는 즉시, 암호화된 통신(HTTPS)으로 전송</li><li>이용 목적: 입력 내용을 회사 이메일로 전달</li><li>보유 기간: 전달 즉시 처리를 마치며 별도로 저장하지 않습니다(업체 고지 기준).</li><li>거부 방법과 효과: 국외 이전을 원하지 않으시면 양식을 이용하지 않고 전화나 이메일로 문의하실 수 있습니다. 이 경우 이 양식으로는 문의를 접수할 수 없습니다.</li></ul>
+<h3>6. 개인정보의 파기 절차 및 방법</h3>
+<p>보유 기간이 지나거나 처리 목적이 달성된 개인정보는 지체 없이 파기합니다. 전자 파일과 이메일은 복구할 수 없는 방법으로 삭제하고, 종이 문서는 분쇄하거나 소각합니다.</p>
+<h3>7. 정보주체의 권리와 행사 방법</h3>
+<p>정보주체는 언제든지 자신의 개인정보 열람, 정정·삭제, 처리 정지, 동의 철회를 요구할 수 있습니다. 아래 개인정보 보호책임자에게 전화나 이메일로 요청하시면 지체 없이 조치합니다. 법정대리인이나 위임을 받은 대리인을 통해서도 요청할 수 있습니다.</p>
+<h3>8. 개인정보의 안전성 확보 조치</h3>
+<ul><li>문의를 받는 이메일 계정의 접근 권한을 담당자로 최소화하고, 비밀번호와 2단계 인증을 적용합니다.</li><li>홈페이지와 문의 전송 구간은 암호화된 통신(HTTPS)을 사용합니다.</li><li>보유 기간이 지난 문의는 정기적으로 확인해 파기합니다.</li></ul>
+<h3>9. 자동 수집 장치의 설치·운영 및 거부</h3>
+<p>회사는 홈페이지에서 쿠키 등 개인정보를 자동으로 수집하는 장치를 설치·운영하지 않습니다.</p>
+<h3>10. 개인정보 보호책임자</h3>
+<ul><li>성명: [성명] / 직책: [직책]</li><li>연락처: [전화번호] / 이메일: [이메일]</li></ul>
+<h3>11. 권익침해 구제 방법</h3>
+<p>개인정보 침해에 대한 상담이나 피해 구제가 필요하시면 아래 기관에 문의하실 수 있습니다.</p>
+<ul><li>개인정보분쟁조정위원회: 1833-6972 (www.kopico.go.kr)</li><li>개인정보침해신고센터: 118 (privacy.kisa.or.kr)</li><li>대검찰청: 1301 (www.spo.go.kr)</li><li>경찰청: 182 (ecrm.police.go.kr)</li></ul>
+<h3>12. 개인정보 처리방침의 변경</h3>
+<p>이 개인정보 처리방침은 2026년 12월 7일부터 적용됩니다. 내용이 바뀌는 경우 이 페이지를 통해 알려 드립니다.</p>
+</div></details>
 </section>
 
 </main>
 <footer class="ft">
 <p>© SOYANG RICE LAB · 주식회사 소양라이스랩 · 농업회사법인 소양주조 · 주류는 만 19세 미만에게 판매하지 않습니다.</p>
-<nav aria-label="하단 메뉴"><a href="about.html">About Us</a><a href="#terms">Terms</a><a href="#privacy">Privacy Policy</a><a href="https://www.instagram.com/s.rice_lab/" target="_blank" rel="noopener">Instagram</a></nav>
 </footer>
 <nav class="fl l" aria-label="바로가기"><a class="chip" href="menu.html">MENU</a><a class="chip" href="about.html">ABOUT</a></nav>
 <div class="fl r"><button class="chip" id="co-btn" type="button" aria-expanded="false" aria-controls="co">COMPANY</button></div>
@@ -57,6 +97,6 @@
 <p><b>주식회사 소양라이스랩</b><br>대표 [대표자명]<br>주소 강원특별자치도 춘천시 신북읍 상천3길 4<br>전화 [전화번호] · 이메일 [이메일]<br>사업자등록번호 [ ]<br>통신판매업 신고번호 [ ]</p>
 <p style="margin-top:12px"><b>농업회사법인 소양주조</b><br>대표 [대표자명]<br>주소 [사업장 주소]<br>사업자등록번호 [ ]</p>
 </div>
-<script src="assets/site.js?v=202612071655"></script>
+<script src="assets/site.js?v=202612071705"></script>
 </body>
 </html>
