@@ -283,3 +283,7 @@ main>h1.sr+*{margin-top:48px}
 }
 /* 이야기 단락 높이 상한: 화면이 아주 길어도(캔버스 등) 단락이 과하게 늘어나지 않게 */
 @media (min-width:821px){.panel{min-height:min(calc(100vh - 150px),720px)}}
+/* 어바웃 이야기: 영문 부제·영문 본문 */
+.panel .en-t{font-size:15px;font-weight:600;color:var(--sub);margin-top:-6px;letter-spacing:-.005em}
+.panel .p.en{color:var(--sub);font-size:13px;line-height:1.75}
+.panel .p.en:first-of-type{margin-top:8px}
