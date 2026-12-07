@@ -134,9 +134,12 @@
   }
 })();
 
-/* 개인정보 처리방침 링크: 펼치고 이동 */
+/* 개인정보 처리방침 팝업 */
 (function(){
-  function openPP(){var d=document.getElementById('privacy');if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'start'});}}
-  document.querySelectorAll('[data-open="privacy"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openPP();});});
-  if(location.hash==='#privacy')openPP();
+  var d=document.getElementById('privacy'); if(!d||!d.showModal)return;
+  function open(){ if(!d.open) d.showModal(); }
+  document.querySelectorAll('[data-open="privacy"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();open();});});
+  d.querySelector('.pp-x').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){ if(e.target===d) d.close(); });
+  if(location.hash==='#privacy') open();
 })();
