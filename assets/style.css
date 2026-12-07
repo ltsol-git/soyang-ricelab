@@ -311,3 +311,11 @@ main>h1.sr+*{margin-top:48px}
 .util{flex-direction:row;align-items:center;gap:14px;padding-top:4px}
 .util .ico{display:inline-flex;color:var(--ink);transition:color .2s ease}
 .util .ico:hover,.util .ico:focus-visible{color:var(--green)}
+/* 문의: 필수 표시 초록 */
+.req{color:var(--green);font-weight:700}
+/* 메뉴: 제품 공통 롤오버 — 사진이 살짝 떠오르고 아래 옅은 그림자, 제품명 초록 */
+.it .im img{transition:transform .45s cubic-bezier(.2,.7,.3,1)}
+@media (hover:hover){
+  .it:hover .im img{transform:translateY(-8px) scale(1.05)}
+}
+@media (prefers-reduced-motion:reduce){.it .im img{transition:none}}
