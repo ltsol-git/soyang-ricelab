@@ -319,3 +319,6 @@ main>h1.sr+*{margin-top:48px}
   .it:hover .im img{transform:translateY(-8px) scale(1.05)}
 }
 @media (prefers-reduced-motion:reduce){.it .im img{transition:none}}
+/* 하단 고정 버튼(MENU·ABOUT·CONTACT·COMPANY): 검정 배경 + 초록 글자 */
+.chip{background:var(--ink);color:var(--green)}
+.chip:hover,.chip:focus-visible,.chip[aria-expanded="true"]{background:var(--green);color:var(--ink)}
