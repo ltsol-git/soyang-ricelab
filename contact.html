@@ -36,15 +36,14 @@
 <label class="fld"><span>성함 / 담당자명 <span class="req" aria-hidden="true">*</span></span><input name="name" type="text" autocomplete="name" required><span class="err" aria-live="polite"></span></label>
 <label class="fld"><span>연락처 <span class="req" aria-hidden="true">*</span></span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required><span class="err" aria-live="polite"></span></label>
 <label class="fld">이메일<input name="email" type="email" autocomplete="email"></label>
+<p class="s">사진이나 참고 자료는 접수 후 회신 메일로 보내주세요.</p>
 </div>
 <div class="col">
 <label class="fld">기업 및 기관명<input name="company" type="text" autocomplete="organization"></label>
 <label class="fld">문의 제품<input name="product" type="text" list="prod-list" placeholder="예) 대왕 플레인술빵"><datalist id="prod-list"><option value="대왕 플레인술빵"><option value="대왕 단호박술빵"><option value="대왕 쑥술빵"><option value="대왕 술빵러스크"></datalist></label>
 <div class="pair"><label class="fld" data-bulk>희망 수량<input name="qty" type="text" placeholder="예) 100개"></label><label class="fld" data-bulk>희망 납품일<input name="date" type="date"></label></div>
 <label class="fld grow"><span>문의 내용 <span class="req" aria-hidden="true">*</span></span><textarea name="message" required></textarea><span class="err" aria-live="polite"></span></label>
-</div>
-<p class="s full">사진이나 참고 자료는 접수 후 회신 메일로 보내주세요.</p>
-<div class="agree full"><input id="agree" name="agree" type="checkbox" required><div><label for="agree">개인정보 수집·이용에 동의합니다. (<span class="req">필수</span>)</label>
+<div class="agree"><input id="agree" name="agree" type="checkbox" required><div><label for="agree">개인정보 수집·이용에 동의합니다. (<span class="req">필수</span>)</label>
 <ul class="s cn">
 <li>수집 항목: (필수) 성함, 연락처, 문의 유형, 문의 내용 / (선택) 기업·기관명, 이메일, 문의 제품, 희망 수량, 희망 납품일</li>
 <li>이용 목적: 문의 확인과 답변, 견적·납품 안내</li>
@@ -53,6 +52,9 @@
 <li>동의를 거부할 수 있습니다. 거부하시면 이 양식으로는 문의를 접수할 수 없으며, 전화나 이메일로 문의하실 수 있습니다.</li>
 </ul>
 <p class="s">자세한 내용은 <a class="ul" href="#privacy" data-open="privacy">개인정보 처리방침</a>을 확인해 주세요.</p><span class="err" aria-live="polite"></span></div></div>
+</div>
+
+
 <div class="full" style="display:flex;flex-direction:column;gap:14px"><button class="btn dark lg" type="submit" style="align-self:flex-start">문의 보내기</button><p id="form-result" class="notice" role="status" tabindex="-1" hidden></p></div>
 </form>
 </section>
