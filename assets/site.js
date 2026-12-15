@@ -125,7 +125,17 @@
       ev.preventDefault();
       var btn = form.querySelector('button[type="submit"]');
       btn.disabled = true; btn.textContent = '보내는 중…';
-      fetch(endpoint, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      var E = form.elements, fd = new FormData();
+      ['access_key', 'from_name', 'botcheck'].forEach(function (k) { if (E[k]) fd.append(k, E[k].type === 'checkbox' ? (E[k].checked ? 'on' : '') : E[k].value); });
+      fd.append('subject', '[소양라이스랩 문의] ' + (E.type.value || '홈페이지 문의') + ' - ' + E.name.value.trim());
+      if (E.email.value.trim()) fd.append('replyto', E.email.value.trim());
+      [['type', '문의 유형'], ['name', '성함'], ['company', '기업·기관명'], ['phone', '연락처'], ['email', '이메일'], ['product', '문의 제품'], ['qty', '희망 수량'], ['date', '희망 납품일'], ['message', '문의 내용']].forEach(function (f) {
+        var el = E[f[0]]; if (!el) return;
+        var box = el.closest('[data-bulk]'); if (box && box.hidden) return;
+        var v = el.value.trim(); if (v) fd.append(f[1], v);
+      });
+      fd.append('개인정보 수집·이용 동의', E.agree.checked ? '동의함' : '');
+      fetch(endpoint, { method: 'POST', body: fd, headers: { Accept: 'application/json' } })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || j.success === false) throw new Error(); }); })
         .then(function () { form.reset(); syncType(); return '문의가 접수되었습니다. 확인 후 연락드리겠습니다.'; })
         .catch(function () { return '전송에 실패했습니다. 잠시 후 다시 시도하거나 전화로 연락해 주세요.'; })
